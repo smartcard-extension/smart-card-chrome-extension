@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/D_Logo.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/Logo.png">
     <img src="./assets/Logo.png" alt="Smart Card Chrome Extension Logo" width="320"/>
   </picture>

@@ -20,7 +20,7 @@ Its purpose is to provide a secure, modular foundation that partners (Citrix, Am
 
 ### Clone and Install
 ```bash
-git clone https://github.com/<your-username>/smart-card-extension.git
+git clone https://github.com/smartcard-extension/smart-card-chrome-extension.git
 cd smart-card-extension
 npm install
 ````

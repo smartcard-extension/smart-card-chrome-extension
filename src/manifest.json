@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Smart Card Extension",
-  "version": "1.0.2.0",
+  "version": "1.0.0",
   "description": "A Smart Card extension for Chrome that allows users to manage and interact with smart cards.",
   "externally_connectable": {
     "matches": ["<all_urls>"]  

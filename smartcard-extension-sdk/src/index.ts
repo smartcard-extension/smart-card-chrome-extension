@@ -170,7 +170,6 @@ export class SmartCardAPIClient {
       }
 
       try {
-        console.log("Sending message to server:", message);
         chrome.runtime.sendMessage(this.extensionId, message, (response) => {
           const err = chrome.runtime.lastError;
           if (err) {
